@@ -77,83 +77,6 @@
           }
         }
       }
-    },
-    "net10.0/win-x64": {
-      "CsvHelper/33.0.1": {
-        "type": "package",
-        "compile": {
-          "lib/net8.0/CsvHelper.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net8.0/CsvHelper.dll": {
-            "related": ".xml"
-          }
-        }
-      },
-      "SixLabors.ImageSharp/3.1.12": {
-        "type": "package",
-        "compile": {
-          "lib/net6.0/SixLabors.ImageSharp.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net6.0/SixLabors.ImageSharp.dll": {
-            "related": ".xml"
-          }
-        },
-        "build": {
-          "build/_._": {}
-        }
-      },
-      "Spectre.Console/0.57.2": {
-        "type": "package",
-        "dependencies": {
-          "Spectre.Console.Ansi": "0.57.2"
-        },
-        "compile": {
-          "lib/net10.0/Spectre.Console.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net10.0/Spectre.Console.dll": {
-            "related": ".xml"
-          }
-        }
-      },
-      "Spectre.Console.Ansi/0.57.2": {
-        "type": "package",
-        "compile": {
-          "lib/net10.0/Spectre.Console.Ansi.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net10.0/Spectre.Console.Ansi.dll": {
-            "related": ".xml"
-          }
-        }
-      },
-      "Spectre.Console.ImageSharp/0.57.2": {
-        "type": "package",
-        "dependencies": {
-          "SixLabors.ImageSharp": "3.1.12",
-          "Spectre.Console": "0.57.2"
-        },
-        "compile": {
-          "lib/net10.0/Spectre.Console.ImageSharp.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net10.0/Spectre.Console.ImageSharp.dll": {
-            "related": ".xml"
-          }
-        }
-      }
     }
   },
   "libraries": {
@@ -276,11 +199,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\s37357\\Lab10\\src\\Wpr.Lab10.Bestiary\\Wpr.Lab10.Bestiary.csproj",
+      "projectUniqueName": "C:\\Users\\s37357\\wprg11\\src\\Wpr.Lab10.Bestiary\\Wpr.Lab10.Bestiary.csproj",
       "projectName": "Wpr.Lab10.Bestiary",
-      "projectPath": "C:\\Users\\s37357\\Lab10\\src\\Wpr.Lab10.Bestiary\\Wpr.Lab10.Bestiary.csproj",
+      "projectPath": "C:\\Users\\s37357\\wprg11\\src\\Wpr.Lab10.Bestiary\\Wpr.Lab10.Bestiary.csproj",
       "packagesPath": "C:\\Users\\s37357\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\s37357\\Lab10\\src\\Wpr.Lab10.Bestiary\\obj\\",
+      "outputPath": "C:\\Users\\s37357\\wprg11\\src\\Wpr.Lab10.Bestiary\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\s37357\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -339,20 +262,6 @@
         ],
         "assetTargetFallback": true,
         "warn": true,
-        "downloadDependencies": [
-          {
-            "name": "Microsoft.AspNetCore.App.Runtime.win-x64",
-            "version": "[10.0.12, 10.0.12]"
-          },
-          {
-            "name": "Microsoft.NETCore.App.Runtime.win-x64",
-            "version": "[10.0.12, 10.0.12]"
-          },
-          {
-            "name": "Microsoft.WindowsDesktop.App.Runtime.win-x64",
-            "version": "[10.0.12, 10.0.12]"
-          }
-        ],
         "frameworkReferences": {
           "Microsoft.NETCore.App": {
             "privateAssets": "all"
@@ -634,11 +543,6 @@
           "System.Xml.XPath.XDocument": "(,5.0.32767]"
         }
       }
-    },
-    "runtimes": {
-      "win-x64": {
-        "#import": []
-      }
     }
   },
   "logs": [
@@ -649,8 +553,7 @@
       "message": "Package 'SixLabors.ImageSharp' 3.1.12 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-gwg2-r3hj-4w44",
       "libraryId": "SixLabors.ImageSharp",
       "targetGraphs": [
-        "net10.0",
-        "net10.0/win-x64"
+        "net10.0"
       ]
     },
     {
@@ -660,8 +563,7 @@
       "message": "Package 'SixLabors.ImageSharp' 3.1.12 has a known high severity vulnerability, https://github.com/advisories/GHSA-j3p4-wp97-rph4",
       "libraryId": "SixLabors.ImageSharp",
       "targetGraphs": [
-        "net10.0",
-        "net10.0/win-x64"
+        "net10.0"
       ]
     },
     {
@@ -671,8 +573,7 @@
       "message": "Package 'SixLabors.ImageSharp' 3.1.12 has a known high severity vulnerability, https://github.com/advisories/GHSA-j9gm-c75j-xc9q",
       "libraryId": "SixLabors.ImageSharp",
       "targetGraphs": [
-        "net10.0",
-        "net10.0/win-x64"
+        "net10.0"
       ]
     },
     {
@@ -682,8 +583,7 @@
       "message": "Package 'SixLabors.ImageSharp' 3.1.12 has a known high severity vulnerability, https://github.com/advisories/GHSA-jjfr-hcj7-qf5w",
       "libraryId": "SixLabors.ImageSharp",
       "targetGraphs": [
-        "net10.0",
-        "net10.0/win-x64"
+        "net10.0"
       ]
     },
     {
@@ -693,8 +593,7 @@
       "message": "Package 'SixLabors.ImageSharp' 3.1.12 has a known high severity vulnerability, https://github.com/advisories/GHSA-v76p-62qx-wwq2",
       "libraryId": "SixLabors.ImageSharp",
       "targetGraphs": [
-        "net10.0",
-        "net10.0/win-x64"
+        "net10.0"
       ]
     },
     {
@@ -704,8 +603,7 @@
       "message": "Package 'SixLabors.ImageSharp' 3.1.12 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-wmxv-xphr-5c9g",
       "libraryId": "SixLabors.ImageSharp",
       "targetGraphs": [
-        "net10.0",
-        "net10.0/win-x64"
+        "net10.0"
       ]
     }
   ]

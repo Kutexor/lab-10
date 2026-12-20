@@ -25,3 +25,4 @@ public class Monster
         ImageFile = imageFile;
     }
 }
+//pozdro
