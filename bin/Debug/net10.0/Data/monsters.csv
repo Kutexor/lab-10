@@ -1,0 +1,5 @@
+Name,Symbol,Health,Threat,X,Y,ImageFile
+Szczur,R,6,niski,8,1,rat.png
+Szkielet,S,12,średni,4,5,skeleton.png
+Szkielet,S,12,średni,9,5,skeleton.png
+Szlam,L,9,niski,2,7,slime.png

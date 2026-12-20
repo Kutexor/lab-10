@@ -1,0 +1,5 @@
+C:\Users\s37357\Lab10\artifacts\win-x64\Assets\Monsters\rat.png
+C:\Users\s37357\Lab10\artifacts\win-x64\Assets\Monsters\skeleton.png
+C:\Users\s37357\Lab10\artifacts\win-x64\Assets\Monsters\slime.png
+C:\Users\s37357\Lab10\artifacts\win-x64\Data\monsters.csv
+C:\Users\s37357\Lab10\artifacts\win-x64\Wpr.Lab10.Bestiary.exe
